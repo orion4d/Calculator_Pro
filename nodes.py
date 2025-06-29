@@ -1,5 +1,4 @@
 # Fichier : scientific_calculator/nodes.py
-# Version avec la calculatrice corrigée pour éviter l'erreur "float modulo".
 
 import math
 
