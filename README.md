@@ -1,5 +1,7 @@
 # 🧮 CalculatorPro - Node Suite for ComfyUI
 
+![image](https://github.com/user-attachments/assets/cf39b1c5-1440-4541-95d1-c01dd5c96776)
+
 A comprehensive suite of utility nodes for ComfyUI, designed to perform scientific calculations, data type conversions, and complex unit conversions directly within your workflows.
 
 This project was born from a simple idea: to integrate powerful and flexible calculation tools into the core of image generation, enabling unprecedented control and automation.
