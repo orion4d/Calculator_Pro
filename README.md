@@ -6,7 +6,8 @@ A comprehensive suite of utility nodes for ComfyUI, designed to perform scientif
 
 This project was born from a simple idea: to integrate powerful and flexible calculation tools into the core of image generation, enabling unprecedented control and automation.
 
-*(Replace this URL with a screenshot of your nodes in action!)*
+![image](https://github.com/user-attachments/assets/b4903740-acf8-4000-80e8-49eb28f9a812)
+
 
 ---
 
