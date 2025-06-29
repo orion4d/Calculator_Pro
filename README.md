@@ -44,7 +44,7 @@ This suite includes a diverse range of nodes, all organized under the main **`Ca
     ```
 3.  Clone this repository:
     ```bash
-    git clone https://YOUR_GITHUB_URL_HERE.git
+    git clone https://github.com/orion4d/Calculator_Pro.git
     ```
     *(Don't forget to replace `https://YOUR_GITHUB_URL_HERE.git` with your repository's actual URL!)*
 4.  Restart ComfyUI.
